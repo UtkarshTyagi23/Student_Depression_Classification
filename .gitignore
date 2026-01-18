@@ -1,0 +1,27 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+.env/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files
+data/
+*.csv
+*.xls
+*.xlsx
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+EOF
